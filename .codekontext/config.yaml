@@ -1,0 +1,48 @@
+version: 1
+project:
+  name: IncomeTaxCalculator
+token_budget:
+  total: 4000
+  allocation:
+    master: 30%
+    features: 30%
+    handover: 20%
+    sessions: 10%
+    index: 10%
+staleness:
+  warn_after_days: 7
+  critical_after_days: 14
+sync:
+  auto: true
+  ignore_paths:
+    - "*.test.ts"
+    - "*.spec.ts"
+    - docs/**
+  feature_detection: path
+export:
+  formats:
+    - claude
+    - agents
+    - cursor
+    - copilot
+    - windsurf
+  auto_export_on_sync: true
+session:
+  developer_name: ${GIT_AUTHOR_NAME}
+  auto_end_after_hours: 8
+  max_retained: 10
+plugins: []
+graph:
+  enabled: false
+  max_depth: 2
+  languages:
+    - typescript
+    - javascript
+    - python
+  exclude_patterns:
+    - node_modules
+    - .git
+    - dist
+    - coverage
+    - __pycache__
+    - .codekontext

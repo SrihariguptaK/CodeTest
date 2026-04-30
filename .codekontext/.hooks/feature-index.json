@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "builtAt": "2026-04-30T12:23:33.490Z",
+  "features": {
+    "IncomeTaxFilingDashboard": {
+      "name": "IncomeTaxFilingDashboard",
+      "group": null,
+      "status": "active",
+      "tokenCount": 0,
+      "paths": [],
+      "lastUpdated": "2026-04-30T12:23:33.477Z",
+      "contentHash": "55c4ea8e"
+    }
+  },
+  "pathIndex": {}
+}
